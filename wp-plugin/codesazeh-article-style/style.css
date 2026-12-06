@@ -1,0 +1,58 @@
+/* ---------- بلوک کد: <div class="cs-code" dir="ltr" data-lang="php"> ---------- */
+.cs-code {
+  direction: ltr; text-align: left; margin: 1.8em 0; border-radius: 14px; overflow: hidden;
+  background: #0f172a; border: 1px solid #1e293b; box-shadow: 0 8px 24px rgba(15, 23, 42, .18);
+}
+.cs-code-bar {
+  display: flex; align-items: center; justify-content: space-between; padding: 8px 14px;
+  background: #1e293b; color: #94a3b8; font: 600 12px/1 ui-monospace, Consolas, monospace; letter-spacing: .08em;
+}
+.cs-code-bar::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: #ef4444;
+  box-shadow: 18px 0 0 #f59e0b, 36px 0 0 #22c55e; margin-right: 54px; }
+.cs-code-bar span { margin-right: auto; }
+.cs-code-bar button {
+  all: unset; cursor: pointer; padding: 5px 12px; border-radius: 8px; background: #334155; color: #e2e8f0;
+  font: 600 12px/1 ui-monospace, Consolas, monospace; transition: background .15s;
+}
+.cs-code-bar button:hover { background: #2563eb; }
+.cs-code pre {
+  margin: 0; padding: 18px 20px; overflow-x: auto; background: transparent; border: 0; border-radius: 0;
+  font: 14px/1.75 ui-monospace, "Cascadia Code", "Fira Code", Consolas, monospace; tab-size: 4;
+  white-space: pre; direction: ltr; text-align: left;
+}
+.cs-code code { background: transparent; color: #e2e8f0; padding: 0; font: inherit; direction: ltr; }
+
+/* رنگ‌های Prism */
+.cs-code .token.comment, .cs-code .token.prolog, .cs-code .token.doctype { color: #64748b; font-style: italic; }
+.cs-code .token.punctuation { color: #94a3b8; }
+.cs-code .token.keyword, .cs-code .token.selector, .cs-code .token.important, .cs-code .token.atrule { color: #c084fc; }
+.cs-code .token.string, .cs-code .token.attr-value, .cs-code .token.char { color: #86efac; }
+.cs-code .token.function, .cs-code .token.class-name { color: #7dd3fc; }
+.cs-code .token.number, .cs-code .token.boolean, .cs-code .token.constant { color: #fdba74; }
+.cs-code .token.variable, .cs-code .token.property, .cs-code .token.attr-name { color: #fda4af; }
+.cs-code .token.tag, .cs-code .token.operator { color: #f0abfc; }
+
+/* کد داخل متن */
+.entry-content p code, .entry-content li code {
+  direction: ltr; unicode-bidi: embed; padding: 2px 7px; border-radius: 6px; background: #eef2ff; color: #3730a3;
+  font: 0.92em ui-monospace, Consolas, monospace;
+}
+
+/* ---------- باکس نکته: <div class="cs-tip"> ---------- */
+.cs-tip {
+  margin: 1.6em 0; padding: 16px 20px; border-radius: 12px; background: #eff6ff;
+  border-right: 5px solid #2563eb; color: #1e3a8a; line-height: 1.9;
+}
+.cs-tip::before { content: "💡 نکته: "; font-weight: 700; }
+
+/* ---------- باکس دعوت به اقدام: <div class="cs-cta"> ---------- */
+.cs-cta {
+  margin: 2.2em 0 1em; padding: 22px 26px; border-radius: 16px; color: #fff;
+  background: linear-gradient(135deg, #1e3a8a, #2563eb); box-shadow: 0 10px 28px rgba(37, 99, 235, .3);
+}
+.cs-cta p { margin: .4em 0; color: #fff; }
+.cs-cta strong { font-size: 1.15em; }
+.cs-cta a { color: #fde68a; font-weight: 700; text-decoration: underline; }
+
+/* ---------- تصاویر مقاله ---------- */
+.entry-content figure.wp-block-image img { border-radius: 14px; box-shadow: 0 6px 20px rgba(15, 23, 42, .12); }
